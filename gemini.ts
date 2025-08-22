@@ -13,8 +13,8 @@ export async function createTags(messageText: string) {
       responseMimeType: "application/json",
       responseSchema: {
         type: Type.ARRAY,
-        minItems: 2,
-        maxItems: 6,
+        minItems: 1,
+        maxItems: 3,
         items: { type: "string" },
       },
     },
